@@ -2,7 +2,7 @@
 // The agenda is a static app. Its encrypted data remains exclusively in localStorage.
 const scope = self.registration.scope;
 const prefix = 'agenda-enseignant-shell:' + scope + ':';
-const cacheName = prefix + 'v2';
+const cacheName = prefix + 'v3';
 const url = name => new URL(name, scope).href;
 const home = url('index.html');
 const assets = ['manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png'].map(url);
